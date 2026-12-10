@@ -24,6 +24,30 @@
           "value": "三量子比特正交超平面的每个线性截面都给出带符号的 doily 几何。它的精确度数提供了确定超平面最小违例数所需的局部下界。\n\n论文列出了 15 条直线和十个各含六条直线的网格。每个网格中，各点出现偶数次，负号直线却有奇数条。把六条直线的方程相加可知，每个网格至少有一处违例，而每条直线恰好出现在四个网格中，因此有 $k$ 处违例的赋值满足 $4k\\ge10$。全零赋值恰好在三条负号直线上违例，达到由此得到的下界 $3$。"
         }
       },
+      "review": {
+        "boundary_cases": "The entire 15-line doily is used, with all three canonical negative lines included.",
+        "correspondence": {
+          "conclusion": "$d(\\mathcal L_2)=3$.",
+          "correspondence": "The equality `contextualityDegree (isotropicLines 2) = 3` in c3.lean:51 uses all generated isotropic lines with the canonical signs and minimizes over every assignment on the nonzero labels. The arbitrary extra bit at zero has no effect on the counts. The zero assignment attains three and the ten parity grids give the matching lower bound in note.tex:159–178, supporting the key-lemma role and its provenance as a reproof.",
+          "definitions": "$V_n=(\\mathbb F_2^2)^n$ with labels $(x_j,z_j)_j$, points the nonzero labels, and $B(u,v)=\\sum_j(x_jz'_j+z_jx'_j)$. The family $\\mathcal L_n$ consists of triples $\\{u,v,u+v\\}$ with $u,v$ distinct, nonzero and $B(u,v)=0$. The canonical operator is $P_v=\\bigotimes_j i^{x_jz_j}X^{x_j}Z^{z_j}$. A line $\\ell$ has bit $s(\\ell)$ defined by $\\prod_{q\\in\\ell}P_q=(-1)^{s(\\ell)}I$. Its violation bit is $\\sum_{q\\in\\ell}f(q)+s(\\ell)$ in $\\mathbb F_2$. The degree $d(C)$ is the minimum number of violated contexts of $C$ over all binary assignments.",
+          "hypotheses": "The complete two-qubit isotropic line family with the canonical Pauli signs.",
+          "reviewer": "site-review-YcRnI9mSzZdH_GsPp2SoKsbAcDYAnSMoEmfjsKJZMgI",
+          "scope": "Original curated target direct-a147301d455dd7c204eab8ab / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Work over the field $\\mathbb F_2=\\{0,1\\}$ in $V_n=(\\mathbb F_2^2)^n$. The points are the nonzero labels. For labels $u=(x_j,z_j)_{j=1}^n$ and $v=(x'_j,z'_j)_{j=1}^n$, the symplectic form is $B(u,v)=\\sum_j(x_jz'_j+z_jx'_j)$. Let $\\mathcal L_n$ be the family of isotropic lines $\\{u,v,u+v\\}$ with $u,v$ distinct and nonzero and $B(u,v)=0$.\n\nA label $v=(x_j,z_j)_{j=1}^n$ represents the canonical Pauli operator $P_v=\\bigotimes_j i^{x_jz_j}X^{x_j}Z^{z_j}$, where $X$ flips a computational basis bit and $Z$ multiplies the basis state for a bit $b$ by $(-1)^b$. The symbol $I$ denotes the identity. For a context $D$ of commuting labels whose operators multiply to $\\pm I$, define its sign bit $s(D)$ by $\\prod_{q\\in D}P_q=(-1)^{s(D)}I$. A binary assignment $f:V_n\\setminus\\{0\\}\\to\\mathbb F_2$ gives $D$ the violation bit $e_D(f)=s(D)+\\sum_{q\\in D} f(q)$ in $\\mathbb F_2$. The context is violated when this bit is $1$. The contextuality degree $d(C)$ of a family $C$ of such contexts is the minimum number of violations in $C$ over all binary assignments.\n\nFor the full two-qubit isotropic line geometry, the generalized quadrangle known as the doily, $d(\\mathcal L_2)=3$."
+        },
+        "dependencies": "The Pauli multiplication identities, the ten-grid incidence count and the parity obstruction on a grid.",
+        "domains": "The geometry has labels in $V_2$. Assignments are binary functions on its 15 nonzero labels.",
+        "evidence": {
+          "audit_sha256": "49e868bf699fc93d722cc0813821143fa8b247c21b2c571923166b8a7b81d638",
+          "owner_pull_request": 1,
+          "proposal_sha256": "041b8238e0512efa3da787e7d9af00a3e3f19cfd5a0c031429b47bbf0b8f962a"
+        },
+        "nonvacuity": "The source lists all 15 lines and gives the zero assignment with three violations. Its ten odd grids force at least three.",
+        "preparer": "site-publication-810d34a0f3588cd553bf8915dddd1d866f3beb64",
+        "reviewer": "site-review-YcRnI9mSzZdH_GsPp2SoKsbAcDYAnSMoEmfjsKJZMgI",
+        "source_sha256": "be14e60853da4e6c60a5328906e48299aee1d6a7da5eb38681f16a06ae2ac316",
+        "target_digest": "86f474e63791067a35f2ff81eef18b61ff431b60c744d1afa64a509b26ec7abb"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "810d34a0f3588cd553bf8915dddd1d866f3beb64",
         "sha256": "be14e60853da4e6c60a5328906e48299aee1d6a7da5eb38681f16a06ae2ac316"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "86f474e63791067a35f2ff81eef18b61ff431b60c744d1afa64a509b26ec7abb"
     }
   }
