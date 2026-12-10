@@ -9,5 +9,34 @@
   "harness_revision": "7c4d354f939d2feac97eac7fb0ee0a1ef09fe091",
   "repository": "lean4human/L4H-20261209-175757-F06D-The-contextuality-degree-of-the-two-qubit-doily",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Work over the field $\\mathbb F_2=\\{0,1\\}$ in $V_n=(\\mathbb F_2^2)^n$. The points are the nonzero labels. For labels $u=(x_j,z_j)_{j=1}^n$ and $v=(x'_j,z'_j)_{j=1}^n$, the symplectic form is $B(u,v)=\\sum_j(x_jz'_j+z_jx'_j)$. Let $\\mathcal L_n$ be the family of isotropic lines $\\{u,v,u+v\\}$ with $u,v$ distinct and nonzero and $B(u,v)=0$.\n\nA label $v=(x_j,z_j)_{j=1}^n$ represents the canonical Pauli operator $P_v=\\bigotimes_j i^{x_jz_j}X^{x_j}Z^{z_j}$, where $X$ flips a computational basis bit and $Z$ multiplies the basis state for a bit $b$ by $(-1)^b$. The symbol $I$ denotes the identity. For a context $D$ of commuting labels whose operators multiply to $\\pm I$, define its sign bit $s(D)$ by $\\prod_{q\\in D}P_q=(-1)^{s(D)}I$. A binary assignment $f:V_n\\setminus\\{0\\}\\to\\mathbb F_2$ gives $D$ the violation bit $e_D(f)=s(D)+\\sum_{q\\in D} f(q)$ in $\\mathbb F_2$. The context is violated when this bit is $1$. The contextuality degree $d(C)$ of a family $C$ of such contexts is the minimum number of violations in $C$ over all binary assignments.\n\nFor the full two-qubit isotropic line geometry, the generalized quadrangle known as the doily, $d(\\mathcal L_2)=3$.",
+          "title": "The contextuality degree of the two-qubit doily",
+          "value": "The doily is the signed geometry in each linear section of the three-qubit perp. Its exact degree supplies the local lower bound that determines the perp minimum.\n\nThe paper lists the 15 lines and ten six-line grids, each with even point multiplicities and an odd number of negative lines. Summing the six equations forces at least one violation per grid, and each line occurs in four grids, so an assignment with $k$ violations satisfies $4k\\ge10$. The all-zero assignment violates exactly the three negative lines and attains the resulting lower bound of three."
+        },
+        "zh": {
+          "statement": "在二元域 $\\mathbb F_2=\\{0,1\\}$ 上取 $V_n=(\\mathbb F_2^2)^n$，以非零标签为点。对标签 $u=(x_j,z_j)_{j=1}^n$ 和 $v=(x'_j,z'_j)_{j=1}^n$，辛形式为 $B(u,v)=\\sum_j(x_jz'_j+z_jx'_j)$。 记 $\\mathcal L_n$ 为全体各向同性直线组成的线族。每条直线形如 $\\{u,v,u+v\\}$，其中 $u,v$ 为不同的非零标签且 $B(u,v)=0$。\n\n标签 $v=(x_j,z_j)_{j=1}^n$ 表示标准泡利算符 $P_v=\\bigotimes_j i^{x_jz_j}X^{x_j}Z^{z_j}$。其中 $X$ 翻转计算基中的比特，$Z$ 将比特 $b$ 对应的计算基态乘以 $(-1)^b$，$I$ 表示恒等算符。设情境 $D$ 由算符两两对易且算符乘积为 $\\pm I$ 的标签组成，由 $\\prod_{q\\in D}P_q=(-1)^{s(D)}I$ 定义其符号位 $s(D)$。对二元赋值 $f:V_n\\setminus\\{0\\}\\to\\mathbb F_2$，在 $\\mathbb F_2$ 中定义违例位 $e_D(f)=s(D)+\\sum_{q\\in D} f(q)$。该位为 $1$ 时，称此情境发生违例。 这类情境组成的情境族 $C$ 的情境性度数 $d(C)$，是在所有二元赋值下 $C$ 中违例数的最小值。\n\n完整的两量子比特各向同性直线几何是通常称为 doily 的广义四边形，其情境性度数为 $d(\\mathcal L_2)=3$。",
+          "title": "两量子比特广义四边形的情境性度数",
+          "value": "三量子比特正交超平面的每个线性截面都给出带符号的 doily 几何。它的精确度数提供了确定超平面最小违例数所需的局部下界。\n\n论文列出了 15 条直线和十个各含六条直线的网格。每个网格中，各点出现偶数次，负号直线却有奇数条。把六条直线的方程相加可知，每个网格至少有一处违例，而每条直线恰好出现在四个网格中，因此有 $k$ 处违例的赋值满足 $4k\\ge10$。全零赋值恰好在三条负号直线上违例，达到由此得到的下界 $3$。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "quote_1: bytes 7885..7937 sha256 29ecde104c1555ee9ef743e90f8cc81e36012865fea7fb59d80a81ee741a744d; quote_2: bytes 7964..9001 sha256 115b62ed778972240f3b0ab311d88171f71d34da0f2aaee96ae9f9ba5ebb67a1",
+        "path": "README.md",
+        "prior_credit": "{\"authors\": [{\"affiliation\": \"ChronoAI Pte Ltd, Singapore\", \"name\": \"Haobo Ma\"}, {\"affiliation\": \"National University of Singapore; ChronoAI Pte Ltd, Singapore\", \"name\": \"Wenlin Zhang\"}], \"concept_doi\": \"10.5281/zenodo.23904467\", \"current_version\": 5, \"doi\": \"10.5281/zenodo.24548100\", \"license\": \"CC-BY-4.0\", \"source\": {\"bytes\": 35565, \"sha256\": \"cf6e7d1921d6054a519401121c955096fd07ca3702e4349c8645daac7e0ca10b\", \"url\": \"/api/v1/collected-papers/hexagon-perp-line-counterexamples/files/source?version=5\"}, \"work\": \"hexagon-perp-line-counterexamples\"}",
+        "revision": "810d34a0f3588cd553bf8915dddd1d866f3beb64",
+        "sha256": "be14e60853da4e6c60a5328906e48299aee1d6a7da5eb38681f16a06ae2ac316"
+      },
+      "state": "preparing",
+      "target_digest": "86f474e63791067a35f2ff81eef18b61ff431b60c744d1afa64a509b26ec7abb"
+    }
+  }
 }
